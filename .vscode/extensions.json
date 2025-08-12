@@ -1,0 +1,9 @@
+{
+  "recommendations": [
+    "Vue.volar",
+    "biomejs.biome",
+    "antfu.unocss",
+    "usernamehw.errorlens",
+    "mikestead.dotenv"
+  ]
+}
